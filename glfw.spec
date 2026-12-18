@@ -12,8 +12,8 @@
 
 Summary:	An OpenGL Framework
 Name:		glfw
-Version:	3.4
-Release:	2
+Version:	3.5.1
+Release:	1
 License:	BSD
 Group:		System/Libraries
 Url:		https://www.glfw.org/
@@ -51,6 +51,7 @@ BuildRequires:	devel(libwayland-client)
 BuildRequires:	devel(libwayland-cursor)
 BuildRequires:	devel(libwayland-egl)
 BuildRequires:	devel(libxkbcommon)
+BuildRequires:	cross-i686-openmandriva-linux-gnu-clang
 %endif
 
 %description
